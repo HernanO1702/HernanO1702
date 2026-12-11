@@ -9,7 +9,7 @@ I’ve completed nine semesters of engineering and hold the intermediate qualifi
 
 ## Radio and signal processing
 
-### [GNU Radio · Broadcast receivers and a wireless link](projects/software-defined-radio.md)
+### [GNU Radio · Broadcast receivers and a wireless link](https://github.com/HernanO1702/HernanO1702/blob/main/projects/software-defined-radio.md)
 
 Our team received and demodulated commercial AM and FM broadcasts. We also established an over-the-air link between two SDR devices using GNU Radio. Working with both ends of the link let us study the transmitter and receiver together.
 
@@ -18,10 +18,10 @@ Our team received and demodulated commercial AM and FM broadcasts. We also estab
 | Team project | My contribution |
 | --- | --- |
 | [SmartHome Bridge](https://github.com/HernanO1702/Proyecto-3#readme) · KNX–DALI gateway | I worked on the STM32 and FreeRTOS firmware that coordinates local controls and KNX Virtual commands for two DALI luminaires. |
-| [Distributed data acquisition](projects/distributed-acquisition.md) · STM32 and Raspberry Pi | I developed STM32 firmware for ultrasonic measurements and integrated FreeRTOS tasks for acquisition, control and status indication. |
-| [Revolventory](projects/revolventory.md) · Electronic component dispenser | I configured ThingsBoard telemetry and dashboards to monitor component stock and reservations. |
-| [Voltoro](projects/voltoro.md) · Gesture-controlled robot | I wrote the robot-side C++ code that translates wireless commands into omnidirectional movement. |
-| [PIC32 digital piano](projects/pic32-piano.md) · Embedded audio | I wrote the MIPS assembly code for tone generation and visual feedback on an OLED display. |
+| [Distributed data acquisition](https://github.com/HernanO1702/HernanO1702/blob/main/projects/distributed-acquisition.md) · STM32 and Raspberry Pi | I developed STM32 firmware for ultrasonic measurements and integrated FreeRTOS tasks for acquisition, control and status indication. |
+| [Revolventory](https://github.com/HernanO1702/HernanO1702/blob/main/projects/revolventory.md) · Electronic component dispenser | I configured ThingsBoard telemetry and dashboards to monitor component stock and reservations. |
+| [Voltoro](https://github.com/HernanO1702/HernanO1702/blob/main/projects/voltoro.md) · Gesture-controlled robot | I wrote the robot-side C++ code that translates wireless commands into omnidirectional movement. |
+| [PIC32 digital piano](https://github.com/HernanO1702/HernanO1702/blob/main/projects/pic32-piano.md) · Embedded audio | I wrote the MIPS assembly code for tone generation and visual feedback on an OLED display. |
 
 ## Technical interests and tools
 
